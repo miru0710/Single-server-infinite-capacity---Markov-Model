@@ -16,11 +16,6 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 
 ![imAGE](2.png)
 
-
-
-## Experiment:
-
-
  
 ## Program
 ![image](https://github.com/ramjan1729/Single-server-infinite-capacity---Markov-Model/assets/103921593/5f1fd58d-5929-4c51-89ea-4cef009e5bad)
@@ -29,4 +24,5 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 <img width="783" height="395" alt="image" src="https://github.com/user-attachments/assets/d1235d0d-cdd2-448b-8eb0-915492b1aa21" />
 
 ## Result :
-
+## Result :
+Thus, the single-server infinite-capacity **(M/M/1):(∞/FIFO)** Markovian queuing model was simulated and analyzed using Visual Components and Python. From the analytical and simulation outputs, the average number of materials in the system (Ls) is **2**, the average number of materials in the conveyor (Lq) is **1.33**, the average waiting time in the system (Ws) is **24 seconds**, and the average waiting time in the conveyor (Wq) is **16 seconds**.
